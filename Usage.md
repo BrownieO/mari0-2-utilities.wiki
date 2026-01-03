@@ -1,4 +1,4 @@
-This repo includes utility scripts to help you create content for the game.
+This repo includes utility scripts to help you create content for Mari0 2.
 
 ## Running
 1. Install Python. Ensure it's added to PATH
