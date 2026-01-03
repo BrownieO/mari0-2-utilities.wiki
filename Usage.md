@@ -13,7 +13,7 @@ This script reads an image of a full level and converts it into an array of tile
 
 It also can output an image of all the unique tiles in order, so you can write the tile lookup table.
 
-You need to make the background of the level image into a solid color and also erase all the entities beforehand. The folder contains example images.
+You need to make the background of the level image into a solid color and also erase all the entities beforehand. Check the demo_files folder for examples.
 
 ### Number grid
 This script generates an image of a grid with each cell numbered.
