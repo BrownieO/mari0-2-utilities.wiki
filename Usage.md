@@ -15,10 +15,10 @@ It also can output an image of all the unique tiles in order, so you can write t
 
 You need to make the background of the level image into a solid color and also erase all the entities beforehand. Check the demo_files folder for examples.
 
+### Update level
+This script tries to update a Mari0 level to the format of Mari0 2. Only the tileset of Super Mario Bros is supported now.
+
 ### Number grid
 This script generates an image of a grid with each cell numbered.
 
 This is useful to author tilesets, levels, etc.
-
-### Update level
-This script tries to update a Mari0 tile list to use the Mari0 2 format. The demo_files folder contains an example list of width 240.
