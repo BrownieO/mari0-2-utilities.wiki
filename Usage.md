@@ -9,7 +9,7 @@
 ### Level OCR
 This script reads an image of a full level and converts it into an array of tile IDs, which you can paste on a level file.
 
-It also can output an image of all the unique tiles in order, so you can write the tile lookup table.
+It also can output an image of all the unique tiles in order, so you can write the tile lookup table by hand.
 
 You need to make the background of the level image into a solid color and also erase all the entities beforehand. Check the demo_files folder for examples.
 
