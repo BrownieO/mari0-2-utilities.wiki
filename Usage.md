@@ -3,7 +3,7 @@
 2. Download the scripts
 3. Open a terminal
 4. Open a script with the terminal
-5. Follow the instructions on screen
+5. Follow the instructions on screen or enter --help
 
 ## Reference
 ### Level OCR
@@ -20,3 +20,9 @@ This script tries to update a Mari0 level to the format of Mari0 2. Only the til
 This script generates an image of a grid with each cell numbered.
 
 This is useful to author tilesets, levels, etc.
+
+## ROM analysis tools used
+1. [Python port](https://github.com/BrownieO/mari0-2-utilities/blob/main/rom_analysis/smm3ds_save_editor.py) of [Super Mario Maker for Nintendo 3DS Save Editor](https://github.com/RealSweeper3/SMM3DSSE/tree/master)
+2. [Super Mario Advance 4 save file]
+3. [Super Mario World TAS tools](https://github.com/rodamaral/smw-tas)
+4. [Super Mario Bros. 3 Lua script](https://github.com/fortenbt/smb3-lua/tree/master)
